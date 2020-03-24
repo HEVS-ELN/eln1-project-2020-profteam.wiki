@@ -2,7 +2,7 @@ Welcome to the eln1-project-2020-profteam wiki!
 
 Basic measurement setup uses this moisture probe:
 
-
+![](https://github.com/HEVS-ELN/eln1-project-2020-profteam/blob/master/PICS/probe2.png)
 
 To measure moisture in test tubes such as:
 
