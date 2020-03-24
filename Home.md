@@ -12,6 +12,5 @@ Measurement data and a sample MATLAB data import file is available here:
 
 https://github.com/AlexandraAndersson/ELN1Projects2020
 
-\[\frac{-b\pm\sqrt{b^2-4ac}}{2a}\]
-<script type="text/javascript" src="https://www.hostmath.com/Math/MathJax.js?config=OK"></script>
+
 
